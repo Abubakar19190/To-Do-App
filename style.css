@@ -1,0 +1,168 @@
+body {
+    background: linear-gradient(135deg, #000000, #ffec82);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.container {
+    background: linear-gradient(135deg, #dbd581, #8d8a5d);
+    padding: 20px;
+    margin: 20px auto;
+    width: fit-content;        /* Auto width based on content */
+    min-width: 90%;            /* Ensures it's wide enough for short tasks */
+    max-width: 95%;            /* Keep some margin on sides */
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border: 1px solid #f08080;
+    transition: transform 0.3s ease;
+    word-wrap: break-word;     /* Break long words instead of overflowing */
+}
+
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.4);
+}
+
+.welcome h1 {
+    color: #000000;
+    text-align: center;
+}
+
+/* Container styling for Add Task */
+.container.add-task {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+/* Form styling */
+.container.add-task form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Input and button styling */
+.container.add-task input[type="text"],
+.container.add-task input[type="datetime-local"] {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 200px;
+}
+
+.container.add-task button {
+    padding: 10px 15px;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.container.add-task button:hover {
+    background-color: #e55b00;
+}
+
+/* Existing add-task special styles */
+.add-task button {
+    background: linear-gradient(145deg, #ff6a00, #ee0979);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 0 8px 0 #b2005a;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.add-task button:active {
+    box-shadow: 0 2px 0 #b2005a;
+    transform: translateY(6px);
+}
+
+.task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.task-list span.complete {
+    color: green;
+    text-decoration: line-through;
+}
+
+.task-list span.incomplete {
+    color: red;
+}
+
+.task-list a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #3498db;
+}
+
+.task-list a:hover {
+    text-decoration: underline;
+}
+
+/* 🔹 Updated button styles */
+button {
+    background: linear-gradient(145deg, #6dd5ed, #2193b0);
+    color: white;
+    border: none;
+    padding: 8px 16px;  /* Adjust padding for height and width */
+    font-size: 14px;    /* Text size inside the button */
+    border-radius: 6px; /* Rounded corners */
+    box-shadow: 0 8px 0 #1976a5;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+button:active {
+    box-shadow: 0 2px 0 #1976a5;
+    transform: translateY(6px);
+}
+
+button.mark-complete {
+    padding: 10px 20px; 
+    font-size: 15px;
+}
+
+button.delete {
+    padding: 10px 20px; 
+    font-size: 15px;
+}
+
+.logo img {
+    height: 80px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+/* Task item styling */
+.task-item {
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.task-item.overdue {
+    background-color: #ffebee;
+    border-color: #f44336;
+}
